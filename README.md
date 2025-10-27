@@ -1,4 +1,4 @@
-Qusetions :
+Questions :
 
 1.	Easiest vs Hardest Issues:
 The easiest issues to fix were the formatting and syntax errors such as PEP8 spacing, removing the unused logging import, and eliminating the eval() statement. These required minimal code changes. The hardest issue was the misuse of global variables, as it required a structural redesign by converting the script into a class-based system. This change affected multiple functions and required careful handling to maintain functionality.
